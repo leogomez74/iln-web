@@ -1,0 +1,148 @@
+{
+  "brand": {
+    "name": "ILN",
+    "tld": ".law"
+  },
+  "header": {
+    "cta": "Agendá tu consulta",
+    "lang": {
+      "es": "ES",
+      "en": "EN"
+    }
+  },
+  "nav": {
+    "nosotros": "Nosotros",
+    "servicios": "Servicios",
+    "blog": "Blog",
+    "penal": "Penal",
+    "familia": "Familia",
+    "constitucional": "Constitucional",
+    "laboral": "Laboral",
+    "notariado": "Notariado",
+    "sucesorio": "Sucesorio",
+    "fideicomisos": "Fideicomisos",
+    "testamentario": "Testamentario",
+    "contacto": "Contacto"
+  },
+  "home": {
+    "hero": {
+      "title": "Asesoría legal clara, moderna y humana.",
+      "subtitle": "Te acompañamos con estrategia y rapidez. Elegí el área y coordiná tu consulta.",
+      "primary": "Ver áreas",
+      "secondary": "Contactar"
+    },
+    "schedule": {
+      "title": "Agendá tu consulta",
+      "description": "Contanos tu caso y te respondemos a la brevedad.",
+      "name": "Nombre",
+      "email": "Email",
+      "phone": "Teléfono",
+      "date": "Fecha",
+      "message": "Mensaje",
+      "submit": "Enviar",
+      "fineprint": "Al enviar, aceptás que te contactemos por este medio."
+    },
+    "areas": {
+      "title": "Áreas",
+      "penal": {
+        "title": "Penal",
+        "description": "Defensa, asesoramiento y acompañamiento en cada etapa del proceso."
+      },
+      "divorcio": {
+        "title": "Divorcio",
+        "description": "Asesoría especializada en divorcios, pensión alimentaria, custodia y acuerdos matrimoniales."
+      },
+      "familia": {
+        "title": "Familia",
+        "description": "Divorcios, alimentos, régimen de comunicación y acuerdos."
+      },
+      "divorcio": {
+        "title": "Divorcio",
+        "description": "Asesoría especializada en divorcios, pensión alimentaria, custodia y acuerdos matrimoniales."
+      },
+      "constitucional": {
+        "title": "Constitucional",
+        "description": "Amparos, medidas cautelares y protección de derechos fundamentales."
+      },
+      "laboral": {
+        "title": "Laboral",
+        "description": "Conflictos laborales, despidos, asesoramiento y negociación."
+      },
+      "notariado": {
+        "title": "Notariado",
+        "description": "Certificaciones, poderes, actas y gestión documental."
+      },
+      "sucesorio": {
+        "title": "Sucesorio",
+        "description": "Sucesiones, declaratorias, partición y trámites relacionados."
+      },
+      "fideicomisos": {
+        "title": "Fideicomisos",
+        "description": "Estructuración y asesoría en fideicomisos según tus necesidades."
+      },
+      "testamentario": {
+        "title": "Testamentario",
+        "description": "Planificación patrimonial, sucesiones y estructuras fiduciarias con enfoque claro y práctico."
+      },
+      "contacto": {
+        "title": "Contacto",
+        "description": "Escribinos y coordinamos el próximo paso."
+      }
+    }
+  }
+  ,
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Artículos y novedades (pronto con fotos).",
+    "readMore": "Leer más",
+    "viewAll": "Ver todo",
+    "sectionLabel": "BLOG",
+    "back": "Volver al blog",
+    "notFound": {
+      "title": "Artículo no encontrado",
+      "description": "El artículo que buscás no existe o fue movido."
+    },
+    "posts": {
+      "1": {
+        "title": "Artículo 1",
+        "excerpt": "Texto genérico de ejemplo para el artículo 1. Próximamente agregaremos imágenes y contenido final.",
+        "content": {
+          "p1": "Este es un texto genérico de ejemplo para el Artículo 1. Sirve como placeholder mientras definimos el contenido final.",
+          "p2": "Podés usar este espacio para explicar el contexto, el problema y las opciones disponibles de forma simple y clara.",
+          "p3": "Cuando tengas las fotos, las sumamos arriba y ajustamos el diseño si hace falta."
+        }
+      },
+      "2": {
+        "title": "Artículo 2",
+        "excerpt": "Texto genérico de ejemplo para el artículo 2. Próximamente agregaremos imágenes y contenido final.",
+        "content": {
+          "p1": "Este es un texto genérico de ejemplo para el Artículo 2. Mantiene el estilo del sitio y sirve para probar la sección Blog.",
+          "p2": "La idea es que acá se publiquen notas cortas con un título claro, un resumen, y luego el detalle.",
+          "p3": "Más adelante podemos sumar categorías, tags o imágenes destacadas si lo necesitás."
+        }
+      },
+      "3": {
+        "title": "Artículo 3",
+        "excerpt": "Texto genérico de ejemplo para el artículo 3. Próximamente agregaremos imágenes y contenido final.",
+        "content": {
+          "p1": "Este es un texto genérico de ejemplo para el Artículo 3. Pensado para visualizar cómo se ve el detalle de un post.",
+          "p2": "Acá podemos incluir recomendaciones, pasos a seguir y una guía general para el lector.",
+          "p3": "Cuando me pases los textos reales, reemplazamos estos placeholders en minutos."
+        }
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Asesoría legal clara, moderna y humana.",
+    "quickLinks": "Enlaces",
+    "services": "Servicios",
+    "contactInfo": "Contacto",
+    "home": "Inicio",
+    "contact": {
+      "phone": "+(506) 0000-0000",
+      "email": "info@iln.law",
+      "address": "San José, Costa Rica"
+    },
+    "copyright": "© 2026 ILN.law"
+  }
+}

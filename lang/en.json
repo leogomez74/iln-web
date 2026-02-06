@@ -1,0 +1,144 @@
+{
+  "brand": {
+    "name": "ILN",
+    "tld": ".law"
+  },
+  "header": {
+    "cta": "Book a consultation",
+    "lang": {
+      "es": "ES",
+      "en": "EN"
+    }
+  },
+  "nav": {
+    "nosotros": "About",
+    "servicios": "Services",
+    "blog": "Blog",
+    "penal": "Criminal",
+    "familia": "Family",
+    "constitucional": "Constitutional",
+    "laboral": "Labor",
+    "notariado": "Notary",
+    "sucesorio": "Succession",
+    "fideicomisos": "Trusts",
+    "testamentario": "Estate Planning",
+    "contacto": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title": "Clear, modern, human legal advice.",
+      "subtitle": "We support you with strategy and speed. Choose an area and book your consultation.",
+      "primary": "See practice areas",
+      "secondary": "Contact"
+    },
+    "schedule": {
+      "title": "Book a consultation",
+      "description": "Tell us about your case and we’ll reply shortly.",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "date": "Date",
+      "message": "Message",
+      "submit": "Send",
+      "fineprint": "By sending, you agree that we may contact you via this channel."
+    },
+    "areas": {
+      "title": "Practice Areas",
+      "penal": {
+        "title": "Criminal",
+        "description": "Defense, advice, and support at every stage of the process."
+      },
+      "divorcio": {
+        "title": "Divorce",
+        "description": "Specialized advice on divorces, alimony, custody and marital agreements."
+      },
+      "familia": {
+        "title": "Family",
+        "description": "Divorce, child support, parenting plans, and agreements."
+      },
+      "constitucional": {
+        "title": "Constitutional",
+        "description": "Injunctions, protective measures, and fundamental rights."
+      },
+      "laboral": {
+        "title": "Labor",
+        "description": "Workplace disputes, dismissals, advice, and negotiation."
+      },
+      "notariado": {
+        "title": "Notary",
+        "description": "Certifications, powers of attorney, notarized acts, and paperwork."
+      },
+      "sucesorio": {
+        "title": "Succession",
+        "description": "Probate matters, declarations, partition, and related procedures."
+      },
+      "fideicomisos": {
+        "title": "Trusts",
+        "description": "Trust structuring and advisory tailored to your needs."
+      },
+      "testamentario": {
+        "title": "Estate Planning",
+        "description": "Estate planning, succession matters, and trust structures with a clear and practical approach."
+      },
+      "contacto": {
+        "title": "Contact",
+        "description": "Write to us and we’ll coordinate the next step."
+      }
+    }
+  }
+  ,
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Articles and updates (photos coming soon).",
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "sectionLabel": "BLOG",
+    "back": "Back to blog",
+    "notFound": {
+      "title": "Post not found",
+      "description": "The post you’re looking for doesn’t exist or was moved."
+    },
+    "posts": {
+      "1": {
+        "title": "Article 1",
+        "excerpt": "Generic placeholder text for article 1. We’ll add photos and final content soon.",
+        "content": {
+          "p1": "This is generic placeholder copy for Article 1, used while we define the final content.",
+          "p2": "You can use this space to explain context, the issue, and the available options in a clear way.",
+          "p3": "Once you provide photos, we’ll place them above and adjust the layout if needed."
+        }
+      },
+      "2": {
+        "title": "Article 2",
+        "excerpt": "Generic placeholder text for article 2. We’ll add photos and final content soon.",
+        "content": {
+          "p1": "This is generic placeholder copy for Article 2. It keeps the site’s style and helps validate the Blog section.",
+          "p2": "The idea is to publish short notes with a clear title, a summary, and then the full detail.",
+          "p3": "Later we can add categories, tags, or featured images if you want."
+        }
+      },
+      "3": {
+        "title": "Article 3",
+        "excerpt": "Generic placeholder text for article 3. We’ll add photos and final content soon.",
+        "content": {
+          "p1": "This is generic placeholder copy for Article 3, meant to preview how a post detail page will look.",
+          "p2": "We can include recommendations, next steps, and a general guide for the reader.",
+          "p3": "When you send the real text, we’ll replace these placeholders quickly."
+        }
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Clear, modern, human legal advice.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contactInfo": "Contact Info",
+    "home": "Home",
+    "contact": {
+      "phone": "+(506) 0000-0000",
+      "email": "info@iln.law",
+      "address": "San José, Costa Rica"
+    },
+    "copyright": "© 2026 ILN.law"
+  }
+}
